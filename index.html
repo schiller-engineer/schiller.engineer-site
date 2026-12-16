@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Primäre SEO-Meta-Tags -->
-  <title>Sascha Schiller | Senior Systems & Network Engineer</title>
+  <title>Sascha Schiller | schiller.engineer — Netzwerkarchitektur, DevSecOps &amp; IT-Compliance</title>
   <meta name="description" content="Unabhängige Beratung und Architektur für deterministische Netzwerke (BGP-EVPN/VXLAN), Zero-Trust-Infrastrukturen, DevSecOps und IT-Compliance (NIS2, DSGVO, BSI IT-Grundschutz)." />
   <meta name="keywords" content="Sascha Schiller, schiller.engineer, Netzwerkarchitekt, DevSecOps, IT-Compliance, BGP EVPN, VXLAN, Zero Trust, NIS2, BSI IT-Grundschutz, Enterprise Linux, Security Engineering" />
   <meta name="author" content="Sascha Schiller" />
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="de_DE" />
   <meta property="og:site_name" content="schiller.engineer" />
-  <meta property="og:title" content="Sascha Schiller | Senior Systems & Network Engineer" />
+  <meta property="og:title" content="Sascha Schiller | schiller.engineer — Network, DevSecOps &amp; Compliance Architecture" />
   <meta property="og:description" content="Deterministische Infrastruktur mit klaren Grenzen: Netzwerkarchitektur, DevSecOps und regulatorische Resilienz auf Basis offener Standards." />
   <meta property="og:url" content="https://schiller.engineer/" />
   <meta property="og:image" content="https://schiller.engineer/bimi.svg" />
@@ -27,7 +27,7 @@
 
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Sascha Schiller | Senior Systems & Network Engineer" />
+  <meta name="twitter:title" content="Sascha Schiller | schiller.engineer" />
   <meta name="twitter:description" content="Independent Network Architecture, DevSecOps &amp; IT Compliance Consulting." />
   <meta name="twitter:image" content="https://schiller.engineer/bimi.svg" />
   <meta name="twitter:image:alt" content="Geometrisches S-Monogramm von schiller.engineer" />
@@ -350,7 +350,7 @@
       border-radius: 6px;
     }
 
-    /* Contact / Footer */
+    /* Contact */
     .contact-box {
       background-color: var(--bg-surface);
       border: 1px solid var(--border-hairline);
@@ -374,149 +374,23 @@
       text-decoration: underline;
     }
 
-    footer {
-      padding: 2rem 0;
-      font-size: 0.85rem;
-      color: var(--ink-muted);
-      border-top: 1px solid var(--border-hairline);
+    /* Legal sections (Impressum & Datenschutz) */
+    .legal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
     }
 
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 1rem;
+    .legal-box {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
     }
 
-    @media (max-width: 780px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-emblem {
-        width: 104px;
-        height: 104px;
-        order: -1;
-      }
-
-      .cards {
-        grid-template-columns: 1fr;
-      }
-
-      nav {
-        gap: 1rem;
-      }
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="container nav-inner">
-      <a class="brand" href="#top">
-        <img src="/bimi.svg" alt="schiller.engineer Emblem" />
-        <span>schiller.engineer</span>
-      </a>
-      <nav aria-label="Hauptnavigation">
-        <a href="#leistungen">Leistungen</a>
-        <a href="#standards">Stack &amp; Standards</a>
-        <a href="#kontakt">Kontakt</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">Independent Systems &amp; Security Engineering</div>
-          <h1>Deterministische Infrastruktur mit klaren Grenzen.</h1>
-          <p class="lead">
-            Netzwerkarchitektur, DevSecOps und regulatorische Resilienz auf Basis offener Standards,
-            nachvollziehbarer Systeme und sauberer Automation — unabhängig und kompromisslos praxisnah.
-          </p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#kontakt">Projekt anfragen</a>
-            <a class="btn btn-secondary" href="#leistungen">Schwerpunkte ansehen</a>
-          </div>
-        </div>
-        <div class="hero-emblem">
-          <img src="/bimi.svg" alt="Geometrisches S-Monogramm von schiller.engineer" />
-        </div>
-      </div>
-    </section>
-
-    <section id="leistungen">
-      <div class="container">
-        <h2>Schwerpunkte</h2>
-        <p class="section-sub">Fundierte Architektur statt Black-Box-Abhängigkeiten.</p>
-        <div class="cards">
-          <article class="card">
-            <span class="card-tag">01 / FABRIC &amp; ROUTING</span>
-            <h3>Netzwerkarchitektur</h3>
-            <p>
-              Segmentierte IP-Fabrics, sauberes Routing, Firewalls und reproduzierbare Netzwerktopologien
-              für stabile Betriebs- und Sicherheitszonen.
-            </p>
-          </article>
-          <article class="card">
-            <span class="card-tag">02 / HARDENING &amp; AUTOMATION</span>
-            <h3>DevSecOps &amp; Plattformen</h3>
-            <p>
-              Gehärtete Linux-Systeme, Zero-Trust-Ansätze, kryptografische Absicherung und automatisierte
-              Deployments über den gesamten Lebenszyklus.
-            </p>
-          </article>
-          <article class="card">
-            <span class="card-tag">03 / RESILIENCE &amp; AUDIT</span>
-            <h3>Compliance &amp; Nachweisbarkeit</h3>
-            <p>
-              Technische Umsetzung und Dokumentation entlang gängiger Sicherheits- und Datenschutzvorgaben
-              mit prüfbarer Nachweisführung.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="standards">
-      <div class="container">
-        <h2>Technologien &amp; Rahmenwerke</h2>
-        <p class="section-sub">Auswahl eingesetzter Bausteine und Standards.</p>
-        <div class="chips">
-          <span class="chip">Enterprise Linux</span>
-          <span class="chip">BGP / OSPF / VXLAN</span>
-          <span class="chip">Zero-Trust &amp; TPM</span>
-          <span class="chip">DNSSEC &amp; Mail Auth (DMARC / BIMI)</span>
-          <span class="chip">NIS2 / DSGVO / IT-Grundschutz</span>
-          <span class="chip">Open-Source-First</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="kontakt">
-      <div class="container">
-        <h2>Kontakt</h2>
-        <p class="section-sub">Direkter Draht für Architektur-Reviews, Beratung und Umsetzung.</p>
-        <div class="contact-box">
-          <div>
-            <strong>Sascha Schiller</strong> | Senior Systems &amp; Network Engineerr<br />
-            <a class="mono-link" href="mailto:sascha@schiller.engineer?subject=Erstkontakt">sascha@schiller.engineer</a>
-          </div>
-          <a class="btn btn-secondary" href="mailto:sascha@schiller.engineer">E-Mail schreiben</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <span>© <span id="year">2026</span> schiller.engineer</span>
-      <span>Ausgeliefert über GitHub Pages</span>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent = String(new Date().getFullYear());
-  </script>
-</body>
-</html>
+    .legal-box h3 {
+      font-size: 1rem;
+      color: var(--ink-primary);
+      margin-bottom: 0.6rem
