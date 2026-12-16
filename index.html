@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Primäre SEO-Meta-Tags -->
-  <title>Sascha Schiller | schiller.engineer — Netzwerkarchitektur, DevSecOps &amp; IT-Compliance</title>
-  <meta name="description" content="Unabhängige Beratung und Architektur für deterministische Netzwerke (BGP-EVPN/VXLAN), Zero-Trust-Infrastrukturen, DevSecOps und IT-Compliance (NIS2, DSGVO, BSI IT-Grundschutz)." />
-  <meta name="keywords" content="Sascha Schiller, schiller.engineer, Netzwerkarchitekt, DevSecOps, IT-Compliance, BGP EVPN, VXLAN, Zero Trust, NIS2, BSI IT-Grundschutz, Enterprise Linux, Security Engineering" />
+  <title>Sascha Schiller | schiller.engineer — Senior Systems &amp; Network Engineer</title>
+  <meta name="description" content="Sascha Schiller — Senior Systems &amp; Network Engineer: Netzwerkarchitektur (Routing, Switching, EVPN/VXLAN, BGP), Linux-Infrastrukturen, Virtualisierung, IT-Security und Compliance (KRITIS, NIS2, BSI IT-Grundschutz)." />
+  <meta name="keywords" content="Sascha Schiller, schiller.engineer, Senior Systems Engineer, Senior Network Engineer, Netzwerkarchitektur, Routing, Switching, BGP, EVPN, VXLAN, Linux, Virtualisierung, IT-Security, KRITIS, NIS2, BSI IT-Grundschutz" />
   <meta name="author" content="Sascha Schiller" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://schiller.engineer/" />
 
-  <!-- Open Graph / Social Media (LinkedIn, Matrix, Mastodon, etc.) -->
+  <!-- Open Graph / Social Media -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="de_DE" />
   <meta property="og:site_name" content="schiller.engineer" />
-  <meta property="og:title" content="Sascha Schiller | schiller.engineer — Network, DevSecOps &amp; Compliance Architecture" />
-  <meta property="og:description" content="Deterministische Infrastruktur mit klaren Grenzen: Netzwerkarchitektur, DevSecOps und regulatorische Resilienz auf Basis offener Standards." />
+  <meta property="og:title" content="Sascha Schiller | schiller.engineer — Senior Systems &amp; Network Engineer" />
+  <meta property="og:description" content="Robuste, skalierbare und transparente Architekturen: Netzwerkarchitektur, Linux-Systeme, Virtualisierung und IT-Security." />
   <meta property="og:url" content="https://schiller.engineer/" />
   <meta property="og:image" content="https://schiller.engineer/bimi.svg" />
   <meta property="og:image:type" content="image/svg+xml" />
@@ -28,7 +28,7 @@
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Sascha Schiller | schiller.engineer" />
-  <meta name="twitter:description" content="Independent Network Architecture, DevSecOps &amp; IT Compliance Consulting." />
+  <meta name="twitter:description" content="Senior Systems &amp; Network Engineer — Netzwerkarchitektur, Linux, Virtualisierung &amp; IT-Security." />
   <meta name="twitter:image" content="https://schiller.engineer/bimi.svg" />
   <meta name="twitter:image:alt" content="Geometrisches S-Monogramm von schiller.engineer" />
 
@@ -49,7 +49,7 @@
         "@id": "https://schiller.engineer/#website",
         "url": "https://schiller.engineer/",
         "name": "schiller.engineer",
-        "description": "Independent Systems, Network & Security Engineering",
+        "description": "Senior Systems & Network Engineering — Netzwerkarchitektur, Linux, Virtualisierung & IT-Security",
         "inLanguage": "de-DE"
       },
       {
@@ -58,19 +58,28 @@
         "name": "Sascha Schiller",
         "url": "https://schiller.engineer/",
         "email": "mailto:sascha@schiller.engineer",
-        "jobTitle": "Network Architect, DevSecOps Architect & IT Compliance Consultant",
+        "jobTitle": "Senior Systems & Network Engineer",
         "image": "https://schiller.engineer/bimi.svg",
+        "sameAs": [
+          "https://www.linkedin.com/in/schillerengineer"
+        ],
         "knowsAbout": [
-          "Network Architecture",
-          "BGP EVPN",
+          "Netzwerkarchitektur",
+          "Routing und Switching",
+          "OSPF",
+          "MP-BGP",
+          "EVPN",
           "VXLAN",
-          "DevSecOps",
-          "Zero Trust Architecture",
-          "Enterprise Linux",
+          "Linux-Infrastrukturen",
+          "OpenStack",
+          "Ceph",
+          "Proxmox VE",
+          "KVM und Libvirt",
+          "IT-Security",
+          "KRITIS",
           "NIS2",
-          "DSGVO",
-          "BSI IT-Grundschutz",
-          "DNSSEC"
+          "CIS Benchmarks",
+          "BSI IT-Grundschutz"
         ]
       },
       {
@@ -85,7 +94,7 @@
         },
         "email": "mailto:sascha@schiller.engineer",
         "areaServed": "DE",
-        "description": "Netzwerkarchitektur, DevSecOps und IT-Compliance auf Basis offener Standards und deterministischer Automation."
+        "description": "Netzwerkarchitektur, IT-Infrastruktur, Linux-basierte Systeme und IT-Security mit Fokus auf Hochverfügbarkeit, Redundanz und Nachweisbarkeit."
       }
     ]
   }
@@ -134,7 +143,7 @@
       position: sticky;
       top: 0;
       z-index: 10;
-      background-color: rgba(248, 250, 252, 0.9);
+      background-color: rgba(248, 250, 252, 0.92);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--border-hairline);
     }
@@ -143,7 +152,9 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 4.25rem;
+      gap: 1rem;
+      min-height: 4.25rem;
+      padding: 0.5rem 0;
     }
 
     .brand {
@@ -156,6 +167,7 @@
       font-weight: 600;
       font-size: 0.95rem;
       letter-spacing: -0.01em;
+      flex-shrink: 0;
     }
 
     .brand img {
@@ -166,8 +178,9 @@
 
     nav {
       display: flex;
-      gap: 1.5rem;
-      font-size: 0.9rem;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.88rem;
     }
 
     nav a {
@@ -183,7 +196,7 @@
 
     /* Hero */
     .hero {
-      padding: 4.5rem 0 3.5rem;
+      padding: 4.25rem 0 3.5rem;
       border-bottom: 1px solid var(--border-hairline);
     }
 
@@ -205,7 +218,7 @@
     }
 
     h1 {
-      font-size: clamp(1.9rem, 4vw, 2.75rem);
+      font-size: clamp(1.85rem, 3.8vw, 2.65rem);
       line-height: 1.15;
       letter-spacing: -0.025em;
       font-weight: 700;
@@ -213,9 +226,9 @@
     }
 
     .lead {
-      font-size: 1.05rem;
+      font-size: 1.03rem;
       color: var(--ink-secondary);
-      max-width: 58ch;
+      max-width: 60ch;
       margin-bottom: 1.75rem;
     }
 
@@ -301,7 +314,7 @@
 
     .cards {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 1.25rem;
     }
 
@@ -333,7 +346,81 @@
       color: var(--ink-secondary);
     }
 
-    /* Stack / Standards strip */
+    /* Experience timeline */
+    .timeline {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .exp-item {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 1.25rem 1.35rem;
+    }
+
+    .exp-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .exp-role {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--ink-primary);
+    }
+
+    .exp-org {
+      color: var(--ink-secondary);
+      font-size: 0.92rem;
+    }
+
+    .exp-period {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .exp-item p {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Certs & Chips */
+    .subgrid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+    }
+
+    .panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 1.35rem;
+    }
+
+    .panel h3 {
+      font-size: 1rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .panel ul {
+      padding-left: 1.15rem;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    .panel li + li {
+      margin-top: 0.35rem;
+    }
+
     .chips {
       display: flex;
       flex-wrap: wrap;
@@ -342,7 +429,7 @@
 
     .chip {
       font-family: var(--font-mono);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--ink-primary);
       background-color: var(--bg-surface);
       border: 1px solid var(--border-hairline);
@@ -474,13 +561,14 @@
       }
 
       .cards,
+      .subgrid,
       .legal-grid {
         grid-template-columns: 1fr;
       }
 
       nav {
-        gap: 0.9rem;
-        font-size: 0.85rem;
+        gap: 0.85rem;
+        font-size: 0.84rem;
       }
     }
   </style>
@@ -493,8 +581,8 @@
         <span>schiller.engineer</span>
       </a>
       <nav aria-label="Hauptnavigation">
-        <a href="#leistungen">Leistungen</a>
-        <a href="#standards">Standards</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#werdegang">Werdegang</a>
         <a href="#kontakt">Kontakt</a>
         <a href="#impressum">Impressum</a>
         <a href="#datenschutz">Datenschutz</a>
@@ -506,15 +594,16 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">Independent Systems &amp; Security Engineering</div>
-          <h1>Deterministische Infrastruktur mit klaren Grenzen.</h1>
+          <div class="eyebrow">Sascha Schiller — Senior Systems &amp; Network Engineer</div>
+          <h1>Robuste, skalierbare und transparente Infrastrukturen.</h1>
           <p class="lead">
-            Netzwerkarchitektur, DevSecOps und regulatorische Resilienz auf Basis offener Standards,
-            nachvollziehbarer Systeme und sauberer Automation — unabhängig und kompromisslos praxisnah.
+            Schwerpunkte in Netzwerkarchitektur, IT-Infrastruktur, IT-Security und Linux-basierten Systemen —
+            von Routing, Switching, Hochverfügbarkeit und Redundanz bis hin zu durchdachten Security-Konzepten
+            und Migrationen im laufenden Betrieb.
           </p>
           <div class="actions">
-            <a class="btn btn-primary" href="#kontakt">Projekt anfragen</a>
-            <a class="btn btn-secondary" href="#leistungen">Schwerpunkte ansehen</a>
+            <a class="btn btn-primary" href="#kontakt">Kontakt aufnehmen</a>
+            <a class="btn btn-secondary" href="#werdegang">Berufserfahrung ansehen</a>
           </div>
         </div>
         <div class="hero-emblem">
@@ -523,50 +612,182 @@
       </div>
     </section>
 
-    <section id="leistungen">
+    <section id="expertise">
       <div class="container">
-        <h2>Schwerpunkte</h2>
-        <p class="section-sub">Fundierte Architektur statt Black-Box-Abhängigkeiten.</p>
+        <h2>Kenntnisse &amp; Expertise</h2>
+        <p class="section-sub">Praxisnahe System- und Netzwerktechnik vom Detail bis zur Gesamtarchitektur.</p>
+
         <div class="cards">
           <article class="card">
-            <span class="card-tag">01 / FABRIC &amp; ROUTING</span>
-            <h3>Netzwerkarchitektur</h3>
+            <span class="card-tag">01 / ROUTING &amp; SWITCHING</span>
+            <h3>Netzwerkarchitektur &amp; Routing</h3>
             <p>
-              Segmentierte IP-Fabrics, sauberes Routing, Firewalls und reproduzierbare Netzwerktopologien
-              für stabile Betriebs- und Sicherheitszonen.
+              Campus-, Datacenter- und ISP-Netzwerke, Layer 2/3, LACP, STP/RSTP/MSTP, OSPF, MP-BGP, PIM,
+              EVPN, VXLAN, IPsec, GRE, Autonomous Systems, Peering sowie Interdomain-Routing (u. a. Cisco,
+              Arista, Aruba, Brocade, Juniper, MikroTik, FRRouting, VyOS).
             </p>
           </article>
+
           <article class="card">
-            <span class="card-tag">02 / HARDENING &amp; AUTOMATION</span>
-            <h3>DevSecOps &amp; Plattformen</h3>
+            <span class="card-tag">02 / CLOUD &amp; VIRTUALISIERUNG</span>
+            <h3>Datacenter, Cloud &amp; Virtualisierung</h3>
             <p>
-              Gehärtete Linux-Systeme, Zero-Trust-Ansätze, kryptografische Absicherung und automatisierte
-              Deployments über den gesamten Lebenszyklus.
+              OpenStack, Ceph, Proxmox VE, IaaS-Plattformen (Private &amp; Hybrid Cloud), SDN, NFV, SD-WAN,
+              KVM, Libvirt, Docker, Open vSwitch, ADC/vADC &amp; Load Balancing sowie CARP, VRRP und HSRP.
             </p>
           </article>
+
           <article class="card">
-            <span class="card-tag">03 / RESILIENCE &amp; AUDIT</span>
-            <h3>Compliance &amp; Nachweisbarkeit</h3>
+            <span class="card-tag">03 / LINUX &amp; STORAGE</span>
+            <h3>Linux, Storage &amp; Infrastruktur</h3>
             <p>
-              Technische Umsetzung und Dokumentation entlang gängiger Sicherheits- und Datenschutzvorgaben
-              mit prüfbarer Nachweisführung.
+              Red Hat Enterprise Linux (RHEL), Rocky Linux, CentOS, Fedora, Linux-Infrastrukturen,
+              SAN, Fibre Channel, Enterprise-Storage, Tape-Archivsysteme sowie Backup- und Recovery-Konzepte.
             </p>
           </article>
+
+          <article class="card">
+            <span class="card-tag">04 / SECURITY &amp; COMPLIANCE</span>
+            <h3>IT-Security, Monitoring &amp; Engineering</h3>
+            <p>
+              Firewall- und Perimeter-Architekturen, Segmentierung, Systemhärtung, Security-Auditing,
+              DNS/DNSSEC/DNSTAP, DANE, TLSA, MTA-STS, SPF, DKIM, DMARC, Reverse Proxies, WAF, Logging &amp;
+              Monitoring im Kontext von KRITIS, NIS2, CIS Benchmarks und BSI IT-Grundschutz.
+            </p>
+          </article>
+        </div>
+
+        <div class="subgrid">
+          <div class="panel">
+            <h3>Zertifizierungen</h3>
+            <ul>
+              <li>Brocade Certified Network Professional</li>
+              <li>Brocade Certified vRouter Engineer</li>
+              <li>Microsoft Certified Professional</li>
+              <li>Fortinet NSE4 (in Vorbereitung)</li>
+            </ul>
+          </div>
+          <div class="panel">
+            <h3>Sprachen &amp; Ausrichtung</h3>
+            <div class="chips" style="margin-bottom: 0.75rem;">
+              <span class="chip">Deutsch (Muttersprache)</span>
+              <span class="chip">Englisch (Verhandlungssicher)</span>
+              <span class="chip">Open Source &amp; Linux</span>
+            </div>
+            <p style="font-size: 0.88rem; color: var(--ink-secondary);">
+              Fokus auf transparente, reproduzierbare Infrastrukturen, saubere Migrationen im laufenden Betrieb
+              und belastbare Nachweisbarkeit im regulierten Umfeld.
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="standards">
+    <section id="werdegang">
       <div class="container">
-        <h2>Technologien &amp; Rahmenwerke</h2>
-        <p class="section-sub">Auswahl eingesetzter Bausteine und Standards.</p>
-        <div class="chips">
-          <span class="chip">Enterprise Linux</span>
-          <span class="chip">BGP / OSPF / VXLAN</span>
-          <span class="chip">Zero-Trust &amp; TPM</span>
-          <span class="chip">DNSSEC &amp; Mail Auth (DMARC / BIMI)</span>
-          <span class="chip">NIS2 / DSGVO / IT-Grundschutz</span>
-          <span class="chip">Open-Source-First</span>
+        <h2>Projekt- und Berufserfahrung</h2>
+        <p class="section-sub">Auswahl beruflicher Stationen und Schwerpunkte.</p>
+
+        <div class="timeline">
+          <article class="exp-item">
+            <div class="exp-head">
+              <div>
+                <span class="exp-role">Senior Network Engineer</span>
+                <span class="exp-org">· Amalphi GmbH (Remote)</span>
+              </div>
+              <span class="exp-period">01/2026 – heute</span>
+            </div>
+            <p>
+              Konzeption, Planung, Implementierung und Troubleshooting komplexer Netzwerkinfrastrukturen im
+              KRITIS-Umfeld auf Basis von Cisco-Nexus-Plattformen für Nutanix-Virtualisierungsumgebungen.
+            </p>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <div>
+                <span class="exp-role">Referenz-Framework für Vertrauens- &amp; Sicherheitsarchitekturen</span>
+                <span class="exp-org">· Eigenes Konzept &amp; Vorhaben</span>
+              </div>
+              <span class="exp-period">11/2024 – 12/2025</span>
+            </div>
+            <p>
+              Auseinandersetzung mit revisionssicherer Nachweisbarkeit von Systemzuständen (NIS2, KRITIS, BSI)
+              sowie Entwicklung eines modularen Referenz-Frameworks auf gehärteten RHEL-kompatiblen Systemen
+              mit Integration von CIS Benchmarks und BSI IT-Grundschutz.
+            </p>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <div>
+                <span class="exp-role">Netzwerkadministrator</span>
+                <span class="exp-org">· Landgard Service GmbH (Hybrid)</span>
+              </div>
+              <span class="exp-period">08/2023 – 10/2024</span>
+            </div>
+            <p>
+              Administration, Wartung und Fehleranalyse von Layer-2- und Cisco-WLAN-Infrastrukturen für rund
+              50 Liegenschaften, Zielarchitektur- und Roll-over-Planung sowie vorbereitende Analysen für
+              Firewall-Migrationen (FortiGate).
+            </p>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <div>
+                <span class="exp-role">Field Service Engineer</span>
+                <span class="exp-org">· Amalphi GmbH (Remote)</span>
+              </div>
+              <span class="exp-period">03/2020 – 07/2023</span>
+            </div>
+            <p>
+              Analyse und Behebung von Hardware- und Infrastrukturstörungen in KRITIS-Netzwerken sowie in
+              SAN-, Fibre-Channel- und Tape-Archivsystemen (u. a. EMC, HPE, IBM).
+            </p>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <div>
+                <span class="exp-role">Systems Architect</span>
+                <span class="exp-org">· Maytrics GmbH (Onsite)</span>
+              </div>
+              <span class="exp-period">10/2017 – 04/2019</span>
+            </div>
+            <p>
+              Konzeption und Betrieb georedundanter, hochverfügbarer IaaS-Plattformen auf Basis von RHEL und
+              CentOS inklusive Brocade-ADC/vADC, Anycast-Routing und verteilter DNS-Infrastrukturen.
+            </p>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <div>
+                <span class="exp-role">Systems- and Network Engineer</span>
+                <span class="exp-org">· DMWD GmbH (Onsite)</span>
+              </div>
+              <span class="exp-period">10/2015 – 09/2017</span>
+            </div>
+            <p>
+              Betrieb eines OpenStack-Clusters mit Ceph-Storage und Brocade-VDX/VCS-Fabric, Brocade-ADX/vADX/vRouter
+              sowie Betrieb eines eigenen Autonomous Systems (eBGP, Peerings, RPKI/ROV) und FISI-Ausbildung.
+            </p>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <div>
+                <span class="exp-role">Weitere Stationen &amp; Ausbildung</span>
+                <span class="exp-org">· Ruhr Systems, Concat AG, IVENSIS, Apothekenservice Ahlenberg, dogado · Ausbildung zum IT-Systemkaufmann (IHK) &amp; Netzwerkadministrator</span>
+              </div>
+              <span class="exp-period">1999 – 2015</span>
+            </div>
+            <p>
+              Langjährige Praxis in Enterprise-Netzwerken (Cisco, HPE, Juniper, Brocade, Extreme, Foundry),
+              Hosting- und Virtualisierungsumgebungen, Standortvernetzung sowie kaufmännisch-technischer Ausbildung.
+            </p>
+          </article>
         </div>
       </div>
     </section>
@@ -574,11 +795,12 @@
     <section id="kontakt">
       <div class="container">
         <h2>Kontakt</h2>
-        <p class="section-sub">Direkter Draht für Architektur-Reviews, Beratung und Umsetzung.</p>
+        <p class="section-sub">Direkter Kontakt für Architektur-, Netzwerk-, Security- und Infrastruktur-Anfragen.</p>
         <div class="contact-box">
           <div>
-            <strong>Sascha Schiller</strong> — schiller.engineer<br />
+            <strong>Sascha Schiller</strong> — Senior Systems &amp; Network Engineer<br />
             <a class="mono-link" href="mailto:sascha@schiller.engineer">sascha@schiller.engineer</a>
+            · <a class="mono-link" href="https://www.linkedin.com/in/schillerengineer" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           </div>
           <a class="btn btn-secondary" href="mailto:sascha@schiller.engineer">E-Mail schreiben</a>
         </div>
@@ -595,21 +817,19 @@
             <p>
               <strong>Sascha Schiller</strong><br />
               schiller.engineer<br />
-              <span class="placeholder">[Straße Hausnummer]</span><br />
-              <span class="placeholder">[PLZ Ort]</span><br />
+              <span class="placeholder">[Ladungsfähige Anschrift ergänzen]</span><br />
               Deutschland
             </p>
             <h3>Kontakt</h3>
             <p>
               E-Mail: <a href="mailto:sascha@schiller.engineer">sascha@schiller.engineer</a><br />
-              Telefon: <span class="placeholder">[Telefonnummer oder Hinweis ergänzen]</span>
+              Profil: <a href="https://www.linkedin.com/in/schillerengineer" target="_blank" rel="noopener noreferrer">linkedin.com/in/schillerengineer</a>
             </p>
           </div>
           <div class="legal-box">
             <h3>Umsatzsteuer &amp; Redaktion</h3>
             <p>
-              USt-IdNr. gemäß § 27a UStG: <span class="placeholder">[DE…]</span><br />
-              (Falls Kleinunternehmer gemäß § 19 UStG: Hinweis entsprechend anpassen.)
+              USt-IdNr. gemäß § 27a UStG: <span class="placeholder">[DE… oder Hinweis nach § 19 UStG ergänzen]</span>
             </p>
             <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
             <p>
@@ -629,7 +849,7 @@
           <h3>1. Verantwortlicher</h3>
           <p>
             Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:<br />
-            Sascha Schiller, <span class="placeholder">[Straße Hausnummer, PLZ Ort]</span>,
+            Sascha Schiller, <span class="placeholder">[Anschrift ergänzen]</span>,
             E-Mail: <a href="mailto:sascha@schiller.engineer">sascha@schiller.engineer</a>.
           </p>
 
@@ -639,24 +859,22 @@
             (GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA / GitHub B.V.,
             Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande).
             Beim Aufruf der Seite verarbeitet GitHub technisch erforderliche Verbindungsdaten (z. B. IP-Adresse,
-            Datum und Uhrzeit des Zugriffs, aufgerufene URL, Browsertyp und Referrer-URL) in Server-Logfiles,
-            um Auslieferung, Stabilität und Sicherheit des Dienstes zu gewährleisten (Rechtsgrundlage:
-            Art. 6 Abs. 1 lit. f DSGVO). Weitere Informationen finden sich in der
+            Zugriffszeitpunkt, aufgerufene URL, Browsertyp und Referrer-URL), um Auslieferung, Stabilität und
+            Sicherheit des Dienstes zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO). Weitere Details enthält die
             <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.
           </p>
 
           <h3>3. Keine Cookies &amp; kein Tracking</h3>
           <p>
-            Diese Website setzt keine Analyse-, Marketing- oder Tracking-Cookies ein und bindet keine
-            externen Schriftarten (wie Google Fonts) oder Drittanbieter-Skripte ein.
+            Es werden weder Analyse-, Marketing- oder Tracking-Cookies gesetzt noch externe Schriftarten oder
+            Drittanbieter-Skripte eingebunden.
           </p>
 
           <h3>4. Kontaktaufnahme per E-Mail</h3>
           <p>
-            Bei einer Kontaktaufnahme per E-Mail werden die übermittelten Daten (z. B. E-Mail-Adresse,
-            Name und Nachrichteninhalt) ausschließlich zur Bearbeitung der Anfrage gespeichert und
-            verarbeitet (Rechtsgrundlage: Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO).
-            Eine Weitergabe an Dritte erfolgt nicht, sofern keine gesetzliche Pflicht besteht.
+            Bei einer Kontaktaufnahme per E-Mail werden die übermittelten Angaben (z. B. E-Mail-Adresse, Name
+            und Inhalt der Nachricht) ausschließlich zur Bearbeitung Ihrer Anfrage verwendet (Art. 6 Abs. 1
+            lit. b bzw. lit. f DSGVO).
           </p>
 
           <h3>5. Ihre Rechte</h3>
@@ -665,7 +883,7 @@
             <li>Auskunft über Ihre gespeicherten Daten (Art. 15 DSGVO)</li>
             <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
             <li>Löschung (Art. 17 DSGVO) oder Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
-            <li>Datenübertragbarkeit (Art. 20 DSGVO) sowie Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>
+            <li>Datenübertragbarkeit (Art. 20 DSGVO) sowie Widerspruch (Art. 21 DSGVO)</li>
             <li>Beschwerde bei einer Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO)</li>
           </ul>
         </div>
