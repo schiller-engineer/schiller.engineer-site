@@ -1,1 +1,155 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+  <!-- Primäre SEO-Meta-Tags -->
+  <title>Sascha Schiller | schiller.engineer — Senior Systems &amp; Network Engineer</title>
+  <meta name="description" content="Sascha Schiller — Senior Systems &amp; Network Engineer: Netzwerkarchitektur (Routing, Switching, EVPN/VXLAN, BGP), Linux-Infrastrukturen, Virtualisierung, IT-Security und Compliance (KRITIS, NIS2, BSI IT-Grundschutz)." />
+  <meta name="keywords" content="Sascha Schiller, schiller.engineer, Senior Systems Engineer, Senior Network Engineer, Netzwerkarchitektur, Routing, Switching, BGP, EVPN, VXLAN, Linux, Virtualisierung, IT-Security, KRITIS, NIS2, BSI IT-Grundschutz" />
+  <meta name="author" content="Sascha Schiller" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://schiller.engineer/" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:site_name" content="schiller.engineer" />
+  <meta property="og:title" content="Sascha Schiller | schiller.engineer — Senior Systems &amp; Network Engineer" />
+  <meta property="og:description" content="Robuste, skalierbare und transparente Architekturen: Netzwerkarchitektur, Linux-Systeme, Virtualisierung und IT-Security." />
+  <meta property="og:url" content="https://schiller.engineer/" />
+  <meta property="og:image" content="https://schiller.engineer/bimi.svg" />
+  <meta property="og:image:type" content="image/svg+xml" />
+  <meta property="og:image:width" content="1000" />
+  <meta property="og:image:height" content="1000" />
+  <meta property="og:image:alt" content="Geometrisches S-Monogramm von schiller.engineer" />
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Sascha Schiller | schiller.engineer" />
+  <meta name="twitter:description" content="Senior Systems &amp; Network Engineer — Netzwerkarchitektur, Linux, Virtualisierung &amp; IT-Security." />
+  <meta name="twitter:image" content="https://schiller.engineer/bimi.svg" />
+  <meta name="twitter:image:alt" content="Geometrisches S-Monogramm von schiller.engineer" />
+
+  <!-- Icons, Browser-UI & Verifikation -->
+  <link rel="icon" type="image/svg+xml" href="/bimi.svg" />
+  <link rel="apple-touch-icon" href="/bimi.svg" />
+  <meta name="theme-color" content="#0c1e36" />
+  <meta name="color-scheme" content="light" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <!-- Strukturierte Daten (Schema.org JSON-LD für Suchmaschinen) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://schiller.engineer/#website",
+        "url": "https://schiller.engineer/",
+        "name": "schiller.engineer",
+        "description": "Senior Systems & Network Engineering — Netzwerkarchitektur, Linux, Virtualisierung & IT-Security",
+        "inLanguage": "de-DE"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://schiller.engineer/#person",
+        "name": "Sascha Schiller",
+        "url": "https://schiller.engineer/",
+        "email": "mailto:sascha@schiller.engineer",
+        "jobTitle": "Senior Systems & Network Engineer",
+        "image": "https://schiller.engineer/bimi.svg",
+        "sameAs": [
+          "https://www.linkedin.com/in/schillerengineer"
+        ],
+        "knowsAbout": [
+          "Netzwerkarchitektur",
+          "Routing und Switching",
+          "OSPF",
+          "MP-BGP",
+          "EVPN",
+          "VXLAN",
+          "Linux-Infrastrukturen",
+          "OpenStack",
+          "Ceph",
+          "Proxmox VE",
+          "KVM und Libvirt",
+          "IT-Security",
+          "KRITIS",
+          "NIS2",
+          "CIS Benchmarks",
+          "BSI IT-Grundschutz"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://schiller.engineer/#service",
+        "name": "schiller.engineer",
+        "url": "https://schiller.engineer/",
+        "logo": "https://schiller.engineer/bimi.svg",
+        "image": "https://schiller.engineer/bimi.svg",
+        "founder": {
+          "@id": "https://schiller.engineer/#person"
+        },
+        "email": "mailto:sascha@schiller.engineer",
+        "areaServed": "DE",
+        "description": "Netzwerkarchitektur, IT-Infrastruktur, Linux-basierte Systeme und IT-Security mit Fokus auf Hochverfügbarkeit, Redundanz und Nachweisbarkeit."
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-surface: #ffffff;
+      --border-hairline: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      height: 100%;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .logo-frame {
+      width: min(76vw, 420px);
+      aspect-ratio: 1 / 1;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 20px;
+      padding: clamp(1.5rem, 4vw, 3rem);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 1px 2px rgba(12, 30, 54, 0.04);
+    }
+
+    .logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <main class="logo-frame">
+    <img src="/bimi.svg" alt="schiller.engineer Logo" />
+  </main>
+</body>
+</html>
