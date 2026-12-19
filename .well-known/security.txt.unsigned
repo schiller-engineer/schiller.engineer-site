@@ -1,0 +1,21 @@
+# Kontaktkanäle (bevorzugt Team- oder Funktionsadresse)
+Contact: mailto:security@schiller.engineer
+Contact: https://schiller.engineer/security/report
+
+# Gültigkeitsende (ISO 8601 mit UTC-Zeitzone; regelmäßig im Voraus verlängern)
+Expires: 2027-12-18T23:59:59Z
+
+# Öffentlicher PGP-Schlüssel für verschlüsselte Schwachstellenmeldungen
+Encryption: https://schiller.engineer/.well-known/pgp-key.txt
+
+# Disclosure-Policy (Scope, Erwartungen, Umgang mit Meldungen / Safe Harbour)
+Policy: https://schiller.engineer/security/policy
+
+# Bevorzugte Sprachen für Triage und Rückmeldung (nur eine Zeile)
+Preferred-Languages: de, en
+
+# Kanonische URL zur Verifikation der Datei
+Canonical: https://schiller.engineer/.well-known/security.txt
+
+# Optional: Dankesliste / Hall of Fame
+Acknowledgments: https://schiller.engineer/security/acknowledgments
